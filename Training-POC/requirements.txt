@@ -1,0 +1,6 @@
+gradio==4.*
+langchain>=0.2
+langgraph>=0.0.31   # adjust for your version
+youtube-transcript-api>=0.6
+ollama==0.1.6       # or langchain-ollama if using that wrapper
+python-dotenv>=1.0  # optional, for env vars
